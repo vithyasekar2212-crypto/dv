@@ -1,0 +1,12 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+df = pd.read_csv(r"C:/Users/Ibscai33.DGVC-MCA/Pictures/iriss.csv")
+print(df.head())
+x = df["Sepal-Length"]
+y = df["Sepal-Width"]
+plt.xlabel("Sepal-Length")
+plt.ylabel("Sepal-Width")
+plt.title("Line Plot Example")
+plt.plot(x,y)
+plt.savefig("sample.png")
+plt.show()
